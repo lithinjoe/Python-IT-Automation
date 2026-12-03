@@ -30,6 +30,17 @@ The script was tested on Ubuntu 26.04.1 LTS running on WSL2.
 - Disk usage: 0.1%
 - Disk status: OK
 
+## Warning Test
+
+The low disk space warning was tested using a temporary copy of the script with simulated disk usage of 95 percent.
+
+Output:
+
+    Disk usage: 95.0%
+    Warning: Low disk space
+
+The test was successful without changing actual disk usage.
+
 ## Purpose
 
 This project was created to practise basic Python programming and understand how scripts can automate routine IT support tasks.
