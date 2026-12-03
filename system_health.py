@@ -13,7 +13,7 @@ total, used, free = shutil.disk_usage("/")
 print("\nDisk Usage")
 print(f"Total: {total / 1024**3:.2f} GiB")
 print(f"Used: {used / 1024**3:.2f} GiB")
-print(f"Free: {free / 1024**3:.2f} GiB")
+print(f"Available: {free / 1024**3:.2f} GiB")
 
 # Check memory usage
 with open("/proc/meminfo", "r") as file:
